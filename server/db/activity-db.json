@@ -1,0 +1,50 @@
+[
+	{
+		"key": 7708,
+		"name": "EN Exam",
+		"maxTimeToEnd": "2026-02-02 17:00",
+		"weight": 150,
+		"maxLength": 259,
+		"realLength": 26
+	},
+	{
+		"key": 8,
+		"name": "DM Test 2nd",
+		"maxTimeToEnd": "2026-01-03 18:30",
+		"weight": 300,
+		"maxLength": 259,
+		"realLength": 51
+	},
+	{
+		"key": 7346,
+		"name": "AI Course",
+		"maxTimeToEnd": "2025-12-21 23:59",
+		"weight": 150,
+		"maxLength": 199,
+		"realLength": 26
+	},
+	{
+		"key": 157,
+		"name": "CA Homework 4",
+		"maxTimeToEnd": "2026-01-04 23:59",
+		"weight": 480,
+		"maxLength": 259,
+		"realLength": 82
+	},
+	{
+		"key": 6927,
+		"name": "SW Topic 22",
+		"maxTimeToEnd": "2025-11-30 12:01",
+		"weight": 17,
+		"maxLength": 80,
+		"realLength": 3
+	},
+	{
+		"key": 190,
+		"name": "CA Homework 2",
+		"maxTimeToEnd": "2025-11-16 23:59",
+		"weight": 480,
+		"maxLength": 71,
+		"realLength": 71
+	}
+]

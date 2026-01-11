@@ -1,0 +1,117 @@
+
+.body {
+  margin: 1.5rem;
+  padding: 1rem;
+
+  border: 0.083rem solid #fff;
+  border-radius: 0.39rem;
+
+  background-color: #f4f4f4;
+}
+
+.empty {
+  margin: 0.45rem 0 0 0rem;
+  
+  border: 0.083rem solid inherit;
+  border-radius: 0.39rem;
+  
+  width: 16rem;
+  
+  font-size: 0.7rem;
+  color: #000;
+  
+  background-color: inherit;
+}
+
+.form {
+  margin: 0.45rem 0 0 0rem;
+  
+  border: 0.083rem solid #aaa;
+  border-radius: 0.39rem;
+  
+  width: 16rem;
+  
+  font-size: 0.7rem;
+  color: #000;
+  
+  background-color: #f4f4f4;
+}
+
+.plus {
+  display: inline-block;
+  
+  margin: 0.45rem 0 0.45rem 0.45rem;
+  padding: 0.6rem 0 0.6rem 0.45rem;
+  
+  border: 0.083rem solid #aaa;
+  border-radius: 0.39rem;
+  
+  width: 3.5rem;
+  
+  background-color: #f4f4f4;
+}
+
+.plus:hover {
+  background-color: #44f444;
+}
+
+.submit {
+  display: inline-block;
+  
+  margin: 0.45rem 0 0.45rem 0.45rem;
+  padding: 0.6rem 0 0.6rem 0.45rem;
+  
+  border: 0.083rem solid #aaa;
+  border-radius: 0.39rem;
+  
+  width: 1rem;
+  
+  background-color: #f4f4f4;
+}
+
+.submit:hover {
+  background-color: #4444f4;
+}
+
+.datetime {
+  display: inline-block;
+  
+  margin: 0.45rem 0 0.45rem 0;
+  padding: 0.6rem 0 0.6rem 0.45rem;
+  
+  border: 0.083rem solid #aaa;
+  border-radius: 0.39rem;
+  
+  width: 7.5rem;
+}
+
+.length {
+  display: inline-block;
+  
+  margin: 0.45rem 0 0.45rem 0;
+  padding: 0.6rem 0 0.6rem 0.45rem;
+  
+  border: 0.083rem solid #aaa;
+  border-radius: 0.39rem;
+  
+  width: 3.5rem;
+}
+
+.alert {
+  position: fixed;
+  top: 10vh;
+  left: 10vh;
+
+  margin-bottom: 15px;
+  padding: 20px;
+
+  border-radius: 4px;
+
+  color: white;
+
+  background-color: #f44444;
+}
+
+.inputalert {
+  background: #faaaaa;
+}

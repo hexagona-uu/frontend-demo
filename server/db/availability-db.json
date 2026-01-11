@@ -1,0 +1,117 @@
+[
+	{
+		"key": 52,
+		"length": 60,
+		"timeBegin": "2025-11-30 15:00",
+		"schedule": [
+			{
+				"activityKey": 7346,
+				"length": 20,
+				"timeBegin": "2025-11-30 15:00",
+				"timeToEnd": "2025-11-30 16:40"
+			},
+			{
+				"activityKey": 7708,
+				"length": 26,
+				"timeBegin": "2025-11-30 16:40",
+				"timeToEnd": "2025-11-30 18:50"
+			},
+			{
+				"activityKey": 8,
+				"length": 14,
+				"timeBegin": "2025-11-30 18:50",
+				"timeToEnd": "2025-11-30 20:00"
+			}
+		]
+	},
+	{
+		"key": 5362,
+		"length": 6,
+		"timeBegin": "2025-11-28 05:30",
+		"schedule": [
+			{
+				"activityKey": 6927,
+				"length": 3,
+				"timeBegin": "2025-11-28 05:30",
+				"timeToEnd": "2025-11-28 05:45"
+			},
+			{
+				"activityKey": 7346,
+				"length": 3,
+				"timeBegin": "2025-11-28 05:45",
+				"timeToEnd": "2025-11-28 06:00"
+			}
+		]
+	},
+	{
+		"key": 135,
+		"length": 3,
+		"timeBegin": "2025-11-28 14:45",
+		"schedule": [
+			{
+				"activityKey": 7346,
+				"length": 3,
+				"timeBegin": "2025-11-28 14:45",
+				"timeToEnd": "2025-11-28 15:00"
+			}
+		]
+	},
+	{
+		"key": 30417,
+		"length": 11,
+		"timeBegin": "2025-10-14 10:05",
+		"schedule": [
+			{
+				"activityKey": 190,
+				"length": 11,
+				"timeBegin": "2025-10-14 10:05",
+				"timeToEnd": "2025-10-14 11:00"
+			}
+		]
+	},
+	{
+		"key": 17,
+		"length": 59,
+		"timeBegin": "2025-12-03 05:05",
+		"schedule": [
+			{
+				"activityKey": 8,
+				"length": 37,
+				"timeBegin": "2025-12-03 05:05",
+				"timeToEnd": "2025-12-03 08:10"
+			},
+			{
+				"activityKey": 157,
+				"length": 22,
+				"timeBegin": "2025-12-03 08:10",
+				"timeToEnd": "2025-12-03 10:00"
+			}
+		]
+	},
+	{
+		"key": 25,
+		"length": 60,
+		"timeBegin": "2026-01-02 15:00",
+		"schedule": [
+			{
+				"activityKey": 157,
+				"length": 60,
+				"timeBegin": "2026-01-02 15:00",
+				"timeToEnd": "2026-01-02 20:00"
+			}
+		]
+	},
+	{
+		"key": 32218,
+		"length": 60,
+		"timeBegin": "2025-11-16 10:00",
+		"schedule": [
+			{
+				"activityKey": 190,
+				"length": 60,
+				"timeBegin": "2025-11-16 10:00",
+				"timeToEnd": "2025-11-16 15:00"
+			}
+		]
+	}
+]
